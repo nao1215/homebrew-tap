@@ -5,13 +5,13 @@
 class Gup < Formula
   desc "Fast manager for Go-installed binaries in $GOBIN: update, export/import, and migrate toolsets across machines"
   homepage ""
-  version "1.10.5"
+  version "1.11.0"
   license "Apache License 2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_darwin_amd64.tar.gz"
-      sha256 "f8ffdbff0511e1a436540a0146dcd9b7b95eb8d7452682a3b912b92a2927f9a0"
+      url "https://github.com/nao1215/gup/releases/download/v1.11.0/gup_1.11.0_darwin_amd64.tar.gz"
+      sha256 "c2658a4465b00d95fd8b0ac119aaddea164a46965ca9f242e016d51452be66a1"
 
       define_method(:install) do
         bin.install "gup"
@@ -21,8 +21,8 @@ class Gup < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_darwin_arm64.tar.gz"
-      sha256 "d4a273d3454e1b85abaca0db41c23303794afe92b4c67f87c692a96fbbf032f9"
+      url "https://github.com/nao1215/gup/releases/download/v1.11.0/gup_1.11.0_darwin_arm64.tar.gz"
+      sha256 "8f33e65b6c813ccfa79ec24d57df8120f2b3d35f037833fd35609772d4709e92"
 
       define_method(:install) do
         bin.install "gup"
@@ -35,8 +35,8 @@ class Gup < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_linux_amd64.tar.gz"
-      sha256 "387b6eab8d4ffcde2c71b3daed08316ddd868a35da82cb91c78a28231dde39b9"
+      url "https://github.com/nao1215/gup/releases/download/v1.11.0/gup_1.11.0_linux_amd64.tar.gz"
+      sha256 "cf4083e9495e781b836d5c27f3a33b1fc003f6f54a546b4351c4974adbdf92ca"
       define_method(:install) do
         bin.install "gup"
         bash_completion.install "completions/gup.bash" => "gup"
@@ -45,8 +45,8 @@ class Gup < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/gup/releases/download/v1.10.5/gup_1.10.5_linux_arm64.tar.gz"
-      sha256 "d43f2d28cb066186a9bcfe29d93708ce45f66605e2cd45cbe7fbccdf044dbad0"
+      url "https://github.com/nao1215/gup/releases/download/v1.11.0/gup_1.11.0_linux_arm64.tar.gz"
+      sha256 "e07daa0edd3980c3e1ec4272a2d51d7ce9947721c22f9602c0a1bb348c0bd325"
       define_method(:install) do
         bin.install "gup"
         bash_completion.install "completions/gup.bash" => "gup"
