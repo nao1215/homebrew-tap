@@ -5,21 +5,21 @@
 class Sqly < Formula
   desc "SQL shell for CSV/TSV/LTSV/JSON/JSONL/Parquet/Excel/ACH/Fedwire + compressed"
   homepage ""
-  version "1.7.8"
+  version "1.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nao1215/sqly/releases/download/v1.7.8/sqly_1.7.8_darwin_amd64.tar.gz"
-      sha256 "326572c950ce2128f4d60d00c40ea44419c5182d1e3da77183cf75f806184a1a"
+      url "https://github.com/nao1215/sqly/releases/download/v1.8.0/sqly_1.8.0_darwin_amd64.tar.gz"
+      sha256 "2745f9d35234cd3780854f983603ef7a5eee1b2089d044fcbec3ddf0a5146160"
 
       define_method(:install) do
         bin.install "sqly"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nao1215/sqly/releases/download/v1.7.8/sqly_1.7.8_darwin_arm64.tar.gz"
-      sha256 "31949a5215bef3e29c2ec3037482081ffaeec75a3b7e090f8d958bbb07dc95c7"
+      url "https://github.com/nao1215/sqly/releases/download/v1.8.0/sqly_1.8.0_darwin_arm64.tar.gz"
+      sha256 "ec8b23df4e71a425f7f473cc6cb5c3631a82307d094762c39c817a72a551ff9d"
 
       define_method(:install) do
         bin.install "sqly"
@@ -29,15 +29,15 @@ class Sqly < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/sqly/releases/download/v1.7.8/sqly_1.7.8_linux_amd64.tar.gz"
-      sha256 "57edefb932d1f1724202931bbe832d6d4ce403671d72ccfbb8a2af246f89ff27"
+      url "https://github.com/nao1215/sqly/releases/download/v1.8.0/sqly_1.8.0_linux_amd64.tar.gz"
+      sha256 "d33b8b90e461de7126f0e40f580fb02e5799b7d21b6b8e7921908400b80a66c7"
       define_method(:install) do
         bin.install "sqly"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/sqly/releases/download/v1.7.8/sqly_1.7.8_linux_arm64.tar.gz"
-      sha256 "fca58769acc23f1f385001fe759c0b19aefa6323f93b54b7085503960033d3c5"
+      url "https://github.com/nao1215/sqly/releases/download/v1.8.0/sqly_1.8.0_linux_arm64.tar.gz"
+      sha256 "38f52a24b7b2444c5fa717d5862a57f6f55d36a98c7e6f13d15911faae0729d7"
       define_method(:install) do
         bin.install "sqly"
       end
