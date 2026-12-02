@@ -4,30 +4,30 @@
 class Msky < Formula
   desc "Misskey client for the terminal that draws pictures and videos inline"
   homepage "https://github.com/nao1215/social-terminal-clients"
-  version "0.18.0"
+  version "0.20.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.18.0/msky-v0.18.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a507e4c3a3c3c08f45deb30336203bdf5c90fd9e5f5c1c38c54e2c13b2cb48c0"
+      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.20.0/msky-v0.20.0-x86_64-apple-darwin.tar.gz"
+      sha256 "cb6a6e7eb27fdb61a3d85aab79a14358d9bae2181bf51eebe85b738d361a9e24"
     end
 
     if Hardware::CPU.arm?
-      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.18.0/msky-v0.18.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0ea7a179bff4b86c8e412e73ebf9d676a83fe420503828206ca3a711051373d1"
+      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.20.0/msky-v0.20.0-aarch64-apple-darwin.tar.gz"
+      sha256 "7c49fff93ecdf671700ceab0d121ebe16e31eca458d480d21d8b1d1368fa8f2a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.18.0/msky-v0.18.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7142fe4b03568ddbd74599af0c61adbfa521fae52da4d193b282d597a910d4fa"
+      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.20.0/msky-v0.20.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c4b50050584b9a74064971ef80959d4c76be547061e0ff0947b9b9a2d7367291"
     end
 
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.18.0/msky-v0.18.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ae4af8ce9b56df495c201e20e0868c87572a889e64324ad83c782094704ce543"
+      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.20.0/msky-v0.20.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b4404ba78fd3c73d9feab65b036357bf214296e946878cfe6d8cbbcd1bfeb900"
     end
   end
 

@@ -4,30 +4,30 @@
 class Mstdn < Formula
   desc "Mastodon client for the terminal with timelines, notifications and posts"
   homepage "https://github.com/nao1215/social-terminal-clients"
-  version "0.18.0"
+  version "0.20.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.18.0/mstdn-v0.18.0-x86_64-apple-darwin.tar.gz"
-      sha256 "579afcc231a169fdd8da90552e8d06e885630c5b959be1d974535b0b1e13b9c3"
+      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.20.0/mstdn-v0.20.0-x86_64-apple-darwin.tar.gz"
+      sha256 "85bbc6a2918d0e6f3b2655960244781929a2359a8285f32806be2c2c92ee1b42"
     end
 
     if Hardware::CPU.arm?
-      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.18.0/mstdn-v0.18.0-aarch64-apple-darwin.tar.gz"
-      sha256 "2597650d030632cf4dbd79e6efdcd8f8452130eb06dd67d44d4b34974fb2d0ce"
+      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.20.0/mstdn-v0.20.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b2e5395ce2a414c2bb5f5bd5e7ccae0c4bc37cffb53bb84a76a2ba81077d21cb"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.18.0/mstdn-v0.18.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ea9551ab962ea4160a2280b9b476b5811bc0ed327288afaf3772478ae0d2312a"
+      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.20.0/mstdn-v0.20.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "00bab955843f88b716d8ce19b3e2ebe8cf4772d7952e0445ca97deeaac68e010"
     end
 
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.18.0/mstdn-v0.18.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5201f72cb29ef6c1526c17cf801eaf526f4250c153fe3cd671e7fdd69b817ee1"
+      url "https://github.com/nao1215/social-terminal-clients/releases/download/v0.20.0/mstdn-v0.20.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "bee4c16270a137d63d88553a64a791ff357aa625672a01c3bd3c34621c798531"
     end
   end
 
