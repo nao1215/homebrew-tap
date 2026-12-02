@@ -5,21 +5,21 @@
 class Jose < Formula
   desc "CLI tool for JOSE - generate JWK/JWKS, sign and verify JWS, encrypt and decrypt JWE"
   homepage "https://nao1215.github.io/jose/"
-  version "0.5.0"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nao1215/jose/releases/download/v0.5.0/jose_0.5.0_darwin_amd64.tar.gz"
-      sha256 "47a2bf66005130860b451679ebd30819ab6bda46aa58dec43182bf100e8647f1"
+      url "https://github.com/nao1215/jose/releases/download/v0.6.0/jose_0.6.0_darwin_amd64.tar.gz"
+      sha256 "a0d78fbbddb72b8a82ce43ecd7d87b96313ae350d42eb27474a21fc56a651e9d"
 
       define_method(:install) do
         bin.install "jose"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nao1215/jose/releases/download/v0.5.0/jose_0.5.0_darwin_arm64.tar.gz"
-      sha256 "cffbdcea97fccf752a10e5bd29b66445db5d31c3e20121d2cdd5b94b07c7d754"
+      url "https://github.com/nao1215/jose/releases/download/v0.6.0/jose_0.6.0_darwin_arm64.tar.gz"
+      sha256 "47cb310d373fe1196474e2f5ea40c129c4418e1fc90950290e45881b7bb77cc1"
 
       define_method(:install) do
         bin.install "jose"
@@ -29,15 +29,15 @@ class Jose < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/jose/releases/download/v0.5.0/jose_0.5.0_linux_amd64.tar.gz"
-      sha256 "c05d70e64b3c0edcfd67d34b7884625295d69a1124f2bd5ee67b32a85c2a7ebe"
+      url "https://github.com/nao1215/jose/releases/download/v0.6.0/jose_0.6.0_linux_amd64.tar.gz"
+      sha256 "bd8e918f69d7864771b7a03a2fa9c6be5688ac180c5f48794dfb42454108e130"
       define_method(:install) do
         bin.install "jose"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nao1215/jose/releases/download/v0.5.0/jose_0.5.0_linux_arm64.tar.gz"
-      sha256 "1f765bdd505bcf637f44e1001704a6eecfceda476c965add1b0335ced53b58a2"
+      url "https://github.com/nao1215/jose/releases/download/v0.6.0/jose_0.6.0_linux_arm64.tar.gz"
+      sha256 "7b4d209523d64bda6ec47e4db4994239dc56fdacc07fdb1fcc083568e6ff6bb7"
       define_method(:install) do
         bin.install "jose"
       end
