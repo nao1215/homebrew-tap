@@ -1,12 +1,12 @@
 cask "rosier" do
-  version "0.5.1"
+  version "0.5.2"
 
   on_arm do
-    sha256 "00bd4c1599a7bc9e04b0baf4d5218cdc77e4ff2a232195833f45ab62a76b1c6f"
+    sha256 "dbfd698625ad90e06b2fa6a1ce610ee5b35c3e38cb00aba9cb0e2491e9905cdf"
     url "https://github.com/nao1215/rosier/releases/download/v#{version}/rosier-v#{version}-aarch64-apple-darwin.zip"
   end
   on_intel do
-    sha256 "ade0a4ce994fc05a32a50059a1b30c8d836411914324e2142a47f1cbc5873507"
+    sha256 "a6de9d60c361b7033a7b62ff270d258af772c64b906ce5c70699ef83ad3c32b1"
     url "https://github.com/nao1215/rosier/releases/download/v#{version}/rosier-v#{version}-x86_64-apple-darwin.zip"
   end
 
