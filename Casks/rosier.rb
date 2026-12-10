@@ -1,18 +1,15 @@
 cask "rosier" do
-  version "0.8.0"
+  version "0.9.1"
 
-  on_arm do
-    sha256 "09b02d0162f5d3950fb91c668708374411e1e3eb93187cd392e72d5df5139595"
-    url "https://github.com/nao1215/rosier/releases/download/v#{version}/rosier-v#{version}-aarch64-apple-darwin.zip"
-  end
-  on_intel do
-    sha256 "18850ce8c3f04c16caf94ecb1d638f6e9511cd13685dd6debd1bd1c42564fcb5"
-    url "https://github.com/nao1215/rosier/releases/download/v#{version}/rosier-v#{version}-x86_64-apple-darwin.zip"
-  end
+  sha256 "1bc2ead36fd37d84d4600ec01689ea6423978e31fb0df6cf1d03318c74e99341"
+  url "https://github.com/nao1215/rosier/releases/download/v#{version}/rosier-v#{version}-aarch64-apple-darwin.zip"
 
   name "Rosier"
   desc "Fast viewer for huge folders of pictures and videos"
   homepage "https://github.com/nao1215/rosier"
+
+  # Apple silicon only: Homebrew no longer builds Intel libmpv.
+  depends_on arch: :arm64
 
   livecheck do
     skip "Updated by the release workflow."
