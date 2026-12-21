@@ -1,7 +1,7 @@
 cask "rosier" do
-  version "0.14.0"
+  version "0.15.0"
 
-  sha256 "199dbfb02fe163355f1720aa8ffb226aee379b23fd5508a62f7c5ede390277ef"
+  sha256 "17d2d325500d2462978fe24f7b49d791a2be81c08c47ca247c7cda911ca4f335"
   url "https://github.com/nao1215/rosier/releases/download/v#{version}/rosier-v#{version}-aarch64-apple-darwin.zip"
 
   name "Rosier"
@@ -18,8 +18,8 @@ cask "rosier" do
   app "Rosier.app"
 
   # Not notarized: without this, macOS refuses to open it.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/Rosier.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Rosier.app"]
   end
 
   zap trash: [
