@@ -1,7 +1,7 @@
 cask "rosier" do
-  version "0.15.0"
+  version "0.16.0"
 
-  sha256 "17d2d325500d2462978fe24f7b49d791a2be81c08c47ca247c7cda911ca4f335"
+  sha256 "98b1280422afd7da182bf07a8fca2580d0a971cd1645dc64bc47d8b95adcfed4"
   url "https://github.com/nao1215/rosier/releases/download/v#{version}/rosier-v#{version}-aarch64-apple-darwin.zip"
 
   name "Rosier"
